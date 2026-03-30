@@ -1,0 +1,32 @@
+﻿<Page x:Class="magaz.pages.mainAdminPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:magaz.pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="mainAdminPage">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="8*"/>
+            <RowDefinition Height="1*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Button x:Name="add" Content="Добавить" Style="{StaticResource BtnW200}" Click="add_Click"/>
+            <Button x:Name="redact" Content="Редактировать" Style="{StaticResource BtnW200}" Click="redact_Click"/>
+            <Button x:Name="remove" Content="Удалить" Style="{StaticResource BtnW200}" Click="remove_Click"/>
+        </StackPanel>
+
+        <DataGrid Grid.Row="1" x:Name="grids" AutoGenerateColumns="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Название" Binding="{Binding Name}"/>
+                <DataGridTextColumn Header="Описание" Binding="{Binding Descrip}"/>
+                <DataGridTextColumn Header="Цена" Binding="{Binding Price}"/>
+                <DataGridTextColumn Header="Категория" Binding="{Binding Category1}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Page>

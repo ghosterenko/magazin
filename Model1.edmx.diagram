@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="81d33aeaa8a8486f880e671b775ba716" Name="Diagram1">
+        <EntityTypeShape EntityType="magazModel.Cart" Width="1.5" PointX="3" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="magazModel.CartItem" Width="1.5" PointX="5.25" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="magazModel.Category" Width="1.5" PointX="0.75" PointY="1.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="magazModel.Product" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="magazModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="magazModel.User" Width="1.5" PointX="0.75" PointY="4.875" IsExpanded="true" />
+        <AssociationConnector Association="magazModel.FK_Cart_User" ManuallyRouted="false" />
+        <AssociationConnector Association="magazModel.FK_CartItem_Cart" ManuallyRouted="false" />
+        <AssociationConnector Association="magazModel.FK_User_Cart" ManuallyRouted="false" />
+        <AssociationConnector Association="magazModel.FK_CartItem_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="magazModel.FK_Product_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="magazModel.FK_Product_Category1" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

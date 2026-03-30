@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49EA42F8-D447-45A9-AFA2-75E5CBE37278}|magaz.csproj|c:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\mainuserpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49EA42F8-D447-45A9-AFA2-75E5CBE37278}|magaz.csproj|solutionrelative:pages\\mainuserpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49EA42F8-D447-45A9-AFA2-75E5CBE37278}|magaz.csproj|c:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\mainuserpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49EA42F8-D447-45A9-AFA2-75E5CBE37278}|magaz.csproj|solutionrelative:pages\\mainuserpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49EA42F8-D447-45A9-AFA2-75E5CBE37278}|magaz.csproj|c:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\mainadminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{49EA42F8-D447-45A9-AFA2-75E5CBE37278}|magaz.csproj|solutionrelative:pages\\mainadminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49EA42F8-D447-45A9-AFA2-75E5CBE37278}|magaz.csproj|c:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\mainadminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49EA42F8-D447-45A9-AFA2-75E5CBE37278}|magaz.csproj|solutionrelative:pages\\mainadminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49EA42F8-D447-45A9-AFA2-75E5CBE37278}|magaz.csproj|c:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49EA42F8-D447-45A9-AFA2-75E5CBE37278}|magaz.csproj|solutionrelative:cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "mainAdminPage.xaml.cs",
+              "DocumentMoniker": "C:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\mainAdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\mainAdminPage.xaml.cs",
+              "ToolTip": "C:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\mainAdminPage.xaml.cs",
+              "RelativeToolTip": "pages\\mainAdminPage.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:38:49.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "mainAdminPage.xaml",
+              "DocumentMoniker": "C:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\mainAdminPage.xaml",
+              "RelativeDocumentMoniker": "pages\\mainAdminPage.xaml",
+              "ToolTip": "C:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\mainAdminPage.xaml",
+              "RelativeToolTip": "pages\\mainAdminPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:38:48.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\CartItem.cs",
+              "RelativeDocumentMoniker": "CartItem.cs",
+              "ToolTip": "C:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\CartItem.cs",
+              "RelativeToolTip": "CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:34:14.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainUserPage.xaml.cs",
+              "DocumentMoniker": "C:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\MainUserPage.xaml.cs",
+              "RelativeDocumentMoniker": "pages\\MainUserPage.xaml.cs",
+              "ToolTip": "C:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\MainUserPage.xaml.cs",
+              "RelativeToolTip": "pages\\MainUserPage.xaml.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAwwGYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T17:15:17.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainUserPage.xaml",
+              "DocumentMoniker": "C:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\MainUserPage.xaml",
+              "RelativeDocumentMoniker": "pages\\MainUserPage.xaml",
+              "ToolTip": "C:\\\u0444\u0430\u0439\u043B\u044B\\wpf\\magaz\\pages\\MainUserPage.xaml",
+              "RelativeToolTip": "pages\\MainUserPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T17:15:15.865Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 84,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
